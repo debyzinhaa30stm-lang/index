@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Relógio Chatinho</title>
+</head>
+<body>
+  <h1 id="hora"></h1>
+
+  <script>
+    function atualizarHora() {
+      const agora = new Date();
+      const hora = agora.toLocaleString("pt-BR", {
+        timeZone: "America/Sao_Paulo"
+      });
+      document.getElementById("hora").innerText = "Hora atual: " + hora;
+    }
+
+    atualizarHora();
+    setInterval(atualizarHora, 1000);
+  </script>
+</body>
+</html>
+
